@@ -1,6 +1,6 @@
 # ISM2411 Capstone — Small-Business Loan Portfolio Analysis
 
-[![Capstone video](https://img.youtube.com/vi/RLeAxlB5fZs/0.jpg)](https://www.youtube.com/watch?v=RLeAxlB5fZs)
+[Watch the capstone video on YouTube](https://youtu.be/RLeAxlB5fZs)
 
 I looked at 5,000 small business loans from a Florida bank to find which loans make money and which ones default
 

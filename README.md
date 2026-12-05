@@ -11,4 +11,4 @@ I looked at 5,000 small business loans from a Florida bank to find which loans m
 4. The charts save to `charts/` and the clean data saves to `data/clean_data.csv`. The report is `capstone_report_solarte.pdf`
 
 ## AI disclosure
-I used Claude to fix code errors so the script would run, check that I had completed all the required steps, and review my finished project. I used ChatGPT to test the script, check the submission requirements, and organize the GitHub repository.
+I used Claude to fix code errors so the script would run, check that I had completed all the required steps, and review my finished project. I used ChatGPT to test the script, check the submission requirements, and organize the GitHub repository. It was also used to test the script, check the submission requirements, and organize the GitHub repository.
